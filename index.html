@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>阿德勒纪念图书馆 · 四册合集深度版</title>
+<meta name="description" content="阿德勒纪念套装 4 册（被讨厌的勇气+幸福的勇气+不完美的父母+生活的科学）— 趣味化深度阅读：理论、实验、原文金句、互动练习全收录。" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Ma+Shan+Zheng&family=ZCOOL+KuaiLe&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { darkMode:'class', theme:{ extend:{
+  fontFamily:{ cinzel:['"Cinzel"','serif'], brush:['"Ma Shan Zheng"','cursive'], fun:['"ZCOOL KuaiLe"','sans-serif'], serif:['"Noto Serif SC"','serif']},
+  colors:{ ink:'#1d1a14', cream:'#fdf6e8', burgundy:'#7a2a3b', brass:'#caa472', forest:'#3f6f5b', dust:'#a4946a', ruby:'#c0364c', sage:'#8db58c', leather:'#6b3e1f', sky:'#6fb6d9'},
+  boxShadow:{ pop:'0 10px 0 -2px rgba(0,0,0,.15), 0 18px 40px -12px rgba(0,0,0,.25)'},
+  animation:{ floaty:'floaty 6s ease-in-out infinite', wiggle:'wiggle .5s ease-in-out infinite', popin:'popin .45s cubic-bezier(.2,.9,.3,1.4) both', shine:'shine 9s linear infinite', flicker:'flicker 4s ease-in-out infinite'},
+  keyframes:{
+    floaty:{'0%,100%':{transform:'translateY(0)'},'50%':{transform:'translateY(-10px)'}},
+    wiggle:{'0%,100%':{transform:'rotate(-3deg)'},'50%':{transform:'rotate(3deg)'}},
+    popin:{'0%':{transform:'scale(.6)',opacity:0},'100%':{transform:'scale(1)',opacity:1}},
+    shine:{'0%':{backgroundPosition:'0% 50%'},'100%':{backgroundPosition:'200% 50%'}},
+    flicker:{'0%,100%':{opacity:.95},'50%':{opacity:.7}},
+  }
+}}}
+</script>
+<style>
+body{font-family:"ZCOOL KuaiLe","Noto Serif SC",system-ui,sans-serif;
+  background:radial-gradient(1200px 600px at 10% -10%,#f3deb7 0,transparent 60%),radial-gradient(900px 500px at 110% 10%,#d8c8a0 0,transparent 60%),radial-gradient(700px 400px at 50% 110%,#dbe8d4 0,transparent 60%),#fdf6e8;color:#1d1a14}
+html.dark body{background:radial-gradient(1200px 600px at 10% -10%,#3a2530 0,transparent 60%),radial-gradient(900px 500px at 110% 10%,#5a4320 0,transparent 60%),radial-gradient(700px 400px at 50% 110%,#1f3a30 0,transparent 60%),#110d08;color:#f5e9d6}
+.grain::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.32;background-image:radial-gradient(rgba(0,0,0,.07) 1px,transparent 1px),radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:24px 24px,17px 17px;background-position:0 0,8px 8px}
+html.dark .grain::before{background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px),radial-gradient(rgba(255,255,255,.03) 1px,transparent 1px)}
+.btn-pop{transition:transform .15s ease,box-shadow .15s ease;box-shadow:0 6px 0 rgba(0,0,0,.2)}
+.btn-pop:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn-pop:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.25)}
+.term{position:relative;cursor:help;border-bottom:2px dotted currentColor}
+.term .tip{position:absolute;left:50%;bottom:130%;transform:translateX(-50%) scale(.9);background:#1d1a14;color:#fdf6e8;padding:.55rem .8rem;border-radius:.75rem;width:max-content;max-width:300px;font-size:.8rem;line-height:1.4;opacity:0;pointer-events:none;transition:all .2s;z-index:50;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.term .tip::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#1d1a14}
+.term:hover .tip{opacity:1;transform:translateX(-50%) scale(1)}
+html.dark .term .tip{background:#fdf6e8;color:#1d1a14}
+html.dark .term .tip::after{border-top-color:#fdf6e8}
+.nav-link.active{background:linear-gradient(135deg,#7a2a3b,#caa472);color:#fff !important;box-shadow:0 6px 18px rgba(122,42,59,.4)}
+.shimmer{background:linear-gradient(90deg,#7a2a3b,#caa472,#3f6f5b,#c0364c,#7a2a3b);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 9s linear infinite}
+.glass{background:rgba(255,255,255,.82);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.6)}
+html.dark .glass{background:rgba(29,26,20,.78);border-color:rgba(255,255,255,.08);color:#f5e9d6}
+.reveal{opacity:0;transform:translateY(24px);transition:all .7s ease}
+.reveal.in{opacity:1;transform:none}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.shake{animation:shake .35s}
+aside::-webkit-scrollbar{width:6px}aside::-webkit-scrollbar-thumb{background:#7a2a3b;border-radius:6px}
+.choice{transition:all .2s}.choice:hover{transform:translateY(-3px) scale(1.02)}
+.spine{position:relative;border-radius:8px 14px 14px 8px;padding:24px 14px;min-height:280px;box-shadow:6px 6px 0 rgba(0,0,0,.15),inset -4px 0 0 rgba(0,0,0,.15),inset 4px 0 0 rgba(255,255,255,.2);color:#fdf6e8;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;cursor:pointer;transition:transform .25s ease}
+.spine::before{content:"";position:absolute;left:8px;top:14px;bottom:14px;width:3px;background:rgba(255,255,255,.3);border-radius:2px}
+.spine .vol{position:absolute;left:50%;top:18px;transform:translateX(-50%);font-family:"Cinzel",serif;letter-spacing:.2em;font-size:.7rem;opacity:.8}
+.spine:hover{transform:translateY(-6px) rotate(-1deg)}
+.qbox{position:relative;padding:18px 22px 18px 50px;border-radius:14px;background:#fdf6e8;color:#1d1a14;border-left:6px solid #7a2a3b;box-shadow:0 6px 20px rgba(0,0,0,.06);margin:8px 0}
+.qbox::before{content:"\201C";position:absolute;left:14px;top:0;font-size:60px;color:#7a2a3b;font-family:"Cinzel",serif;line-height:1;opacity:.4}
+html.dark .qbox{background:#3a2c20;color:#f5e9d6;border-left-color:#caa472}
+html.dark .qbox::before{color:#caa472}
+.concept{border-radius:14px;padding:14px 16px;background:#fff;border:2px solid #caa472;box-shadow:0 5px 0 rgba(202,164,114,.3)}
+html.dark .concept{background:#2a2218;color:#f5e9d6;border-color:#caa472}
+.case{border-radius:14px;padding:16px 18px;position:relative;margin-top:12px;background:linear-gradient(160deg,rgba(63,111,91,.12),rgba(202,164,114,.12));border:1px solid rgba(63,111,91,.3)}
+.case::before{content:"案例";position:absolute;top:-12px;left:14px;background:#3f6f5b;color:#fff;padding:2px 10px;border-radius:999px;font-size:.7rem;letter-spacing:.1em}
+.ex{border-left:4px solid #c0364c;background:rgba(192,54,76,.08);padding:10px 14px;border-radius:0 10px 10px 0;margin-top:8px;font-size:.9rem}
+html.dark .ex{background:rgba(192,54,76,.18)}
+.nbadge{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#7a2a3b,#caa472);color:#fff;font-family:"Cinzel",serif;font-weight:700;flex-shrink:0;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+.candle{display:inline-block;font-size:1.2em;animation:flicker 4s ease-in-out infinite}
+.egg{position:fixed;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#7a2a3b,#caa472);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.2);z-index:60}
+.egg:hover{animation:wiggle .6s ease-in-out infinite}
+details > summary{cursor:pointer;list-style:none}
+details > summary::-webkit-details-marker{display:none}
+details[open] summary .chev{transform:rotate(90deg)}
+.chev{display:inline-block;transition:transform .2s}
+</style>
+</head>
+<body class="grain relative">
+
+<header class="sticky top-0 z-40 backdrop-blur bg-cream/80 dark:bg-ink/80 border-b border-burgundy/20 dark:border-brass/30">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center gap-3">
+    <button id="menuBtn" class="md:hidden text-2xl"><i class="fa-solid fa-bars"></i></button>
+    <a href="#top" class="flex items-center gap-2">
+      <span class="text-3xl candle">🕯️</span>
+      <span class="font-cinzel text-lg md:text-xl shimmer font-bold tracking-wider">ADLER LIBRARY</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-1 ml-4 text-sm">
+      <a href="#adler" class="nav-link px-3 py-1.5 rounded-full hover:bg-burgundy/10">阿德勒其人</a>
+      <a href="#book1" class="nav-link px-3 py-1.5 rounded-full hover:bg-burgundy/10">Ⅰ 被讨厌</a>
+      <a href="#book2" class="nav-link px-3 py-1.5 rounded-full hover:bg-burgundy/10">Ⅱ 幸福</a>
+      <a href="#book3" class="nav-link px-3 py-1.5 rounded-full hover:bg-burgundy/10">Ⅲ 不完美父母</a>
+      <a href="#book4" class="nav-link px-3 py-1.5 rounded-full hover:bg-burgundy/10">Ⅳ 生活科学</a>
+      <a href="#master" class="nav-link px-3 py-1.5 rounded-full hover:bg-burgundy/10">总评测</a>
+    </nav>
+    <div class="ml-auto flex items-center gap-2">
+      <button id="darkBtn" class="btn-pop bg-burgundy text-white font-bold px-3 py-1.5 rounded-full text-sm">
+        <i class="fa-solid fa-moon"></i><span class="ml-1 hidden sm:inline">夜读</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="mobileMenu" class="md:hidden fixed inset-0 z-50 hidden">
+  <div class="absolute inset-0 bg-black/40" onclick="toggleMenu(false)"></div>
+  <div class="absolute top-0 left-0 bottom-0 w-72 bg-cream dark:bg-ink p-5 shadow-2xl overflow-auto">
+    <div class="font-cinzel text-lg mb-4 tracking-widest">📚 LIBRARY MAP</div>
+    <div class="flex flex-col gap-2 text-sm" id="mNav"></div>
+  </div>
+</div>
+
+<main id="top" class="relative z-10 max-w-5xl mx-auto px-4 py-10">
+
+  <!-- HERO -->
+  <section class="reveal text-center pt-6 pb-12">
+    <div class="text-7xl md:text-8xl"><span class="candle">🕯️</span><span class="mx-3">📚</span><span class="candle">🕯️</span></div>
+    <div class="font-cinzel tracking-[0.4em] text-sm md:text-base text-burgundy mt-2">— ALFRED ADLER MEMORIAL LIBRARY —</div>
+    <h1 class="font-brush text-5xl md:text-7xl mt-2"><span class="shimmer">阿德勒纪念图书馆</span></h1>
+    <p class="mt-3 text-lg md:text-xl">"<span class="term">自我启发之父<span class="tip">Alfred Adler (1870-1937)，奥地利精神科医生，与弗洛伊德、荣格并列三大心理学派。"个体心理学" (Individual Psychology) 创始人。</span></span>" · 纪念套装 4 册全收录</p>
+    <p class="mt-1 text-sm opacity-70">全球总销量逾 350 万册 · 本页含原书理论、实验、案例、原文金句、互动练习</p>
+    <div class="mt-6 flex items-center justify-center gap-3 flex-wrap">
+      <a href="#adler" class="btn-pop bg-burgundy text-white font-bold px-5 py-3 rounded-2xl">📜 阿德勒其人</a>
+      <a href="#book1" class="btn-pop bg-brass text-ink font-bold px-5 py-3 rounded-2xl">📖 进入正文</a>
+      <a href="#master" class="btn-pop bg-forest text-white font-bold px-5 py-3 rounded-2xl">🎓 总考核</a>
+    </div>
+
+    <div class="grid grid-cols-4 gap-3 mt-10 max-w-3xl mx-auto">
+      <a href="#book1" class="spine bg-gradient-to-b from-burgundy to-ruby">
+        <div class="vol">VOL Ⅰ</div>
+        <div class="font-fun text-base [writing-mode:vertical-rl] mx-auto mt-6">被讨厌的勇气</div>
+        <div class="text-[10px] opacity-70 text-center font-cinzel">2013</div>
+      </a>
+      <a href="#book2" class="spine bg-gradient-to-b from-forest to-sage">
+        <div class="vol">VOL Ⅱ</div>
+        <div class="font-fun text-base [writing-mode:vertical-rl] mx-auto mt-6">幸福的勇气</div>
+        <div class="text-[10px] opacity-70 text-center font-cinzel">2016</div>
+      </a>
+      <a href="#book3" class="spine bg-gradient-to-b from-brass to-dust">
+        <div class="vol">VOL Ⅲ</div>
+        <div class="font-fun text-base [writing-mode:vertical-rl] mx-auto mt-6">不完美的父母</div>
+        <div class="text-[10px] opacity-70 text-center font-cinzel">阿德勒原著</div>
+      </a>
+      <a href="#book4" class="spine bg-gradient-to-b from-leather to-burgundy">
+        <div class="vol">VOL Ⅳ</div>
+        <div class="font-fun text-base [writing-mode:vertical-rl] mx-auto mt-6">生活的科学</div>
+        <div class="text-[10px] opacity-70 text-center font-cinzel">1929</div>
+      </a>
+    </div>
+  </section>
+
+  <div id="content">
+
+  <!-- 阿德勒其人 -->
+  <section id="adler" class="reveal mb-20">
+    <div class="flex items-center gap-3 mb-6"><span class="text-3xl">🧓</span>
+      <h2 class="font-fun text-3xl md:text-4xl">前传 · 阿德勒其人（必读）</h2></div>
+    <div class="glass rounded-3xl p-6 md:p-8 shadow-pop">
+      <p class="leading-relaxed">理解这四本书，先认识这位<b>"被弗洛伊德开除"的心理学家</b>。他的理论不是凭空想出来的，是从他<b>自己的人生伤口</b>里长出来的。</p>
+
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="concept">
+          <div class="nbadge mb-2">①</div>
+          <div class="font-fun text-lg">病弱的童年（自卑感的起源）</div>
+          <p class="text-sm mt-1">阿德勒幼年得过<b>佝偻病</b>，3 岁那年弟弟在他<b>身边的床上</b>去世。他立志学医，部分是为了"<b>战胜死亡</b>"。这个童年伤口直接孕育了他后来最核心的概念：<b>自卑感是健康的，是推动一切努力的引擎</b>。</p>
+          <div class="ex">📖 原文：<i>"凡是有人活着，那里就有自卑感。问题不是它存在，而是<b>怎么处理</b>它。"</i> — 《生活的科学》</div>
+        </div>
+
+        <div class="concept">
+          <div class="nbadge mb-2">②</div>
+          <div class="font-fun text-lg">差生 → 名医（"补偿"的活样本）</div>
+          <p class="text-sm mt-1">阿德勒读小学时<b>数学差到老师建议他退学</b>当鞋匠。父亲拒绝，他自己拼命补，最后<b>数学反而成了班上第一</b>。这件事让他坚信："<b>能力是训练出来的，不是命定的。</b>"</p>
+          <div class="ex">💡 这个亲身经历，正是他后来反对"原因论"（你被童年决定了）的现实证据。</div>
+        </div>
+
+        <div class="concept">
+          <div class="nbadge mb-2">③</div>
+          <div class="font-fun text-lg">与弗洛伊德决裂（1911）</div>
+          <p class="text-sm mt-1">阿德勒原是弗洛伊德"<b>星期三精神分析协会</b>"主席。但他坚决反对<b>泛性论</b>，认为人的动机不是性，而是<b>"克服自卑、追求优越"</b>。1911 年他带着 9 个支持者出走，创立"<b>个体心理学</b>"。</p>
+          <div class="ex">💥 弗洛伊德怒斥：<i>"阿德勒的所谓心理学，不过是把性的字眼去掉了。"</i> 但历史证明，阿德勒影响了整个现代积极心理学和自我启发运动。</div>
+        </div>
+
+        <div class="concept">
+          <div class="nbadge mb-2">④</div>
+          <div class="font-fun text-lg">儿童教育的开创者</div>
+          <p class="text-sm mt-1">阿德勒在维也纳建立了<b>全球第一批儿童心理咨询所</b>（22 间），免费向工人阶级开放。他的信念："<b>所有人格问题都能在童年找到根，也能在童年的<u>重新解释</u>中化解。</b>"</p>
+          <div class="ex">📌 第Ⅲ册《不完美的父母》、第Ⅳ册《生活的科学》大量内容直接来自他这二十年的咨询案例。</div>
+        </div>
+      </div>
+
+      <div id="timeline" class="mt-8">
+        <div class="font-cinzel text-xs opacity-70 tracking-widest mb-2">— TIMELINE —</div>
+        <div class="space-y-2 text-sm">
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1870</span><span>生于维也纳郊区，犹太家庭，家中第二子。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1888</span><span>进入维也纳大学医学院。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1902</span><span>加入弗洛伊德"星期三精神分析协会"。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1911</span><span><b>与弗洛伊德决裂</b>，创立"个体心理学协会"。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1914</span><span>《器官缺陷及其心理补偿》—— 奠定"自卑/补偿"理论。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1920s</span><span>维也纳儿童咨询所；广泛欧洲巡回演讲。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1929</span><span><b>《生活的科学》</b>(The Science of Living) —— 第Ⅳ册原书。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1934</span><span>移居美国，任教长岛医学院。</span></div>
+          <div class="flex gap-3"><span class="font-cinzel text-burgundy w-16">1937</span><span>5 月 28 日苏格兰阿伯丁演讲途中心脏病发去世，享年 67。</span></div>
+        </div>
+      </div>
+
+      <div class="qbox mt-6">我们最重要的工作，是把自己从过去的束缚中解放出来，去主动选择我们想成为的人。
+        <div class="text-right text-xs opacity-70 mt-2">— Alfred Adler</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 第Ⅰ册 ============== -->
+  <section id="book1" class="reveal mb-20">
+    <div class="rounded-3xl p-6 md:p-8 bg-gradient-to-br from-burgundy/15 to-ruby/10 border-2 border-burgundy/30 shadow-pop">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="text-5xl">📖</div>
+        <div>
+          <div class="font-cinzel tracking-widest text-xs text-burgundy">VOLUME Ⅰ · 2013</div>
+          <h2 class="font-fun text-3xl md:text-4xl">被讨厌的勇气</h2>
+          <div class="text-sm opacity-70">岸见一郎 × 古贺史健 · 全球累计销量 700 万</div>
+        </div>
+      </div>
+
+      <p class="leading-relaxed">全书采用<b>苏格拉底式对话体</b>：愤世嫉俗的青年深夜上门，要让"哲人"承认阿德勒派是错的。五个夜晚下来，他被颠覆了世界观。</p>
+
+      <div class="mt-6 space-y-5">
+        <details open class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-burgundy/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 第一夜 · 我们的不幸是谁的错？</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p><b>📜 核心命题：</b>否定"原因论"，确立"<b>目的论</b>"。</p>
+            <div class="concept" id="purpose">
+              <div class="font-fun text-base">📌 概念 1：目的论 (Teleology)</div>
+              <p class="mt-1">弗洛伊德派：现在 = 过去<b>原因</b>导致的结果（决定论）。<br/>阿德勒派反过来：现在 = 你为某个"<b>目的</b>"而<b>选择</b>的结果。</p>
+              <div class="ex">📖 <i>"人不是被过去推着前进，而是被未来的目的拉着前进。"</i></div>
+            </div>
+            <div class="case">
+              <div class="font-fun text-base">🎬 名场面：闭门不出的姐姐</div>
+              <p class="mt-1">一位姐姐多年不出门，家人都说"她童年被霸凌"。<b>原因论：</b>过去霸凌→现在退缩。<b>哲人解读：</b>她<b>需要</b>"不出门"这个状态——
+              <ul class="ml-5 list-disc mt-1 space-y-1">
+                <li>不出门 → 父母焦虑 → <b>父母围着她转</b>（获得关注）</li>
+                <li>不出门 → "我没去考试"（不必面对"我不行"）</li>
+                <li>不出门 → 一个稳固的"特别"身份</li>
+              </ul>
+              青年炸了："这是对受害者的暴行！"哲人："不，是<b>给她自由</b>——既然是选的，<b>明天就能选不一样</b>。"</p>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 概念 2：愤怒是被"召唤"的</div>
+              <p class="mt-1">青年："服务员洒到我身上，<b>所以</b>我大发雷霆。" 哲人："你是<b>为了让对方屈服</b>，临时把'愤怒'这件武器从抽屉里拿出来的。"</p>
+              <div class="ex">📖 <i>"你打孩子时被警察从门口看到，你能<b>立刻</b>把愤怒收起来——这就证明它是工具。"</i></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-burgundy/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 第二夜 · 一切烦恼都源于人际关系</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p><b>📜 核心命题：</b>"如果宇宙中只有你一人，烦恼归零。" — 阿德勒</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 自卑感 vs 自卑情结</div>
+              <ul class="mt-2 space-y-1">
+                <li>• <b>自卑感 (Inferiority Feeling)：</b>"我矮，所以想长高/练弹跳"——驱动力，健康。</li>
+                <li>• <b>自卑情结 (Inferiority Complex)：</b>"我矮，所以打不了篮球，都怪父母"——借口，毒药。</li>
+              </ul>
+              <div class="ex">📖 <i>"自卑感人人都有；自卑情结是把自卑当成不努力的<b>许可证</b>。"</i></div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 优越情结 (Superiority Complex)</div>
+              <p class="mt-1">把自卑情结翻面：通过表现"特别"来掩盖自卑。最隐蔽的形式——<b>"不幸炫耀"</b>：用我的悲剧让你听话。</p>
+              <div class="ex">🎬 案例：女士在咖啡店一遍遍跟朋友讲自己有多惨——其实在用"惨"换关注与道德优越感。</div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 人生不是赛道</div>
+              <p class="mt-1">健康目标：跟<b>"理想的自己"</b>比。一旦把人生设成赛道，连父母朋友都成对手。</p>
+              <div class="ex">📖 <i>"我们走的不是水平的赛道，而是<b>垂直的山路</b>。每个人在自己的路上。"</i></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-burgundy/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 第三夜 · 让干涉你的人见鬼去（课题分离）</summary>
+          <div class="mt-4 space-y-3 text-sm" id="tasks">
+            <p><b>📜 核心命题：<span class="text-burgundy">课题分离</span>—— 全书最实用工具。</b></p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 怎么判断"是谁的课题"？</div>
+              <p class="mt-1">唯一问句：这件事的<b>最终后果</b>由<b>谁</b>承担？ → 承担者 = 课题所有者。</p>
+              <ul class="mt-2 ml-4 space-y-1 list-disc">
+                <li>孩子不写作业 → 后果他承担 → <b>孩子的课题</b></li>
+                <li>你怕领导讨厌你 → 内心煎熬是你的 → <b>你的课题</b>；他怎么看你 → 他的课题</li>
+                <li>父母逼你考公 → 职业后果你承担 → <b>你的课题</b>；他们的焦虑是他们的</li>
+              </ul>
+            </div>
+            <div class="case">
+              <div class="font-fun text-base">🎬 寓言：把马牵到河边</div>
+              <p class="mt-1"><b>"你可以把马牵到河边，但你不能强迫它喝水。"</b><br/>你能：把马牵去、给干净的水、坐在旁边。<br/>你不能：替马喝下去。<br/>很多父母/伴侣/老板正在替马喝，然后还怪马"不感激"。</p>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 自由 = 被某些人讨厌</div>
+              <p class="mt-1">不可能<b>所有人都喜欢你</b>。你越想让所有人喜欢，越失去自由。</p>
+              <div class="ex">📖 <i>"10 个人里，<b>1 个一定讨厌你，7 个无所谓，2 个会喜欢你</b>。你为什么为那 1 个改造自己？"</i></div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 课题分离 ≠ 冷漠</div>
+              <p class="mt-1">是"<b>我尊重你的课题，需要时帮你</b>"。但不替你喝水。这就是为什么阿德勒派又强调"<b>共同体感觉</b>"。</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-burgundy/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 第四夜 · 要有被讨厌的勇气</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p><b>📜 核心命题：</b>从课题分离回到关系——通过"<b>共同体感觉</b>"。</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 共同体感觉 (Gemeinschaftsgefühl)</div>
+              <p class="mt-1">阿德勒派的<b>最高目标</b>，分三层：</p>
+              <ul class="mt-1 ml-4 space-y-1 list-disc">
+                <li><b>归属感：</b>"我可以在这里" — 不需要被有用着才在。</li>
+                <li><b>信赖感：</b>"我相信他——哪怕他会辜负我"。</li>
+                <li><b>贡献感：</b>"我感觉对这个共同体有用"——是<b>感觉</b>，不需要对方确认。</li>
+              </ul>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 横向关系，不批评不表扬</div>
+              <p class="mt-1">爆炸性观点：<b>表扬也是纵向关系</b>（"我评你做得对/好"）。健康关系是横向 = "<b>我看见你 + 我感谢你</b>"。</p>
+              <div class="ex">🎬 案例：妈妈说"宝宝真棒！"—— 孩子接收到的潜台词是"<b>我得继续被妈妈打分</b>"。改成"<b>谢谢你今天自己穿了鞋，妈妈轻松多了</b>"——平等。</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-burgundy/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 第五夜 · 认真活在此时此刻</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p><b>📜 核心命题：</b>人生不是<b>一条要走完的路</b>，是<b>无数个"现在"</b>串成的舞蹈。</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 生活样式 (Lifestyle)</div>
+              <p class="mt-1">10 岁前后定下的世界观滤镜，决定你怎么看自己/他人/世界。<b>可以重选，但需要勇气</b>——一旦改了，所有借口失效。</p>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 起舞，不要朝山顶赶路</div>
+              <p class="mt-1">如果人生是登山，99% 的人会绝望地死在半路。阿德勒说：人生是<b>跳舞</b>，每一步都<b>当下完成</b>，没有目的地。</p>
+              <div class="ex">📖 <i>"就像旅行：迈出家门那一刻起，旅行已经开始，<b>不是到酒店才算</b>。"</i></div>
+            </div>
+            <div class="qbox">并不存在普遍性的人生意义，只有<b>你赋予自己人生</b>的意义。
+              <div class="text-right text-xs opacity-70 mt-1">— 第五夜结语</div></div>
+          </div>
+        </details>
+      </div>
+
+      <div class="mt-8 p-5 rounded-2xl bg-burgundy/10 border border-burgundy/30">
+        <div class="font-fun text-xl mb-3">📝 Vol Ⅰ 即时复习（3 题）</div>
+        <div id="quizV1"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 第Ⅱ册 ============== -->
+  <section id="book2" class="reveal mb-20">
+    <div class="rounded-3xl p-6 md:p-8 bg-gradient-to-br from-forest/15 to-sage/15 border-2 border-forest/30 shadow-pop">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="text-5xl">📗</div>
+        <div>
+          <div class="font-cinzel tracking-widest text-xs text-forest">VOLUME Ⅱ · 2016</div>
+          <h2 class="font-fun text-3xl md:text-4xl">幸福的勇气</h2>
+          <div class="text-sm opacity-70">岸见一郎 × 古贺史健 · 《被讨厌的勇气》正统续作</div>
+        </div>
+      </div>
+      <p class="leading-relaxed">三年后，青年成了<b>中学教师</b>，气势汹汹回来："我按阿德勒派教，<b>班级翻了天</b>。" 哲人答："你站到了真正的入口。"——本书把视角从"个人自由"升级到"<b>建立关系</b>"。</p>
+
+      <div class="mt-6 space-y-5">
+        <details open class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-forest/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 阿德勒"人生三大任务"</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>阿德勒把人生归为三件必修课：</p>
+            <div class="grid md:grid-cols-3 gap-3">
+              <div class="concept"><div class="nbadge mb-2">①</div><b>工作 (Work)</b><p class="text-sm opacity-90 mt-1">怎么贡献于这个共同体？工作的本质不是赚钱，是<b>共同体感觉的入口</b>。</p></div>
+              <div class="concept"><div class="nbadge mb-2">②</div><b>交友 (Friendship)</b><p class="text-sm opacity-90 mt-1">怎么与他人建立<b>平等</b>的横向关系？比工作更难一层。</p></div>
+              <div class="concept"><div class="nbadge mb-2">③</div><b>爱 (Love)</b><p class="text-sm opacity-90 mt-1">怎么从「我」走到「我们」？阿德勒认为这是<b>最难的任务</b>。</p></div>
+            </div>
+            <div class="ex">📖 <i>"逃避三大任务的人，必然产生神经症。"</i> — 阿德勒</div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-forest/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 教育篇 · 尊敬 + 自立 + 不奖不罚</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <div class="concept">
+              <div class="font-fun text-base">📌 尊敬 (Respect) = 看见对方本来的样子</div>
+              <p class="mt-1">岸见引用 Erich Fromm：<b>"尊敬，是按这个人原本的样子看待他、知道他独一无二的能力。"</b> ≠ 让他变成"你想要的"。</p>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 教育的唯一目标：自立</div>
+              <p class="mt-1">不是听话、不是分数、不是合规——是让孩子<b>"我能自己决定"</b>。</p>
+              <div class="ex">🎬 案例：青年问"班里乱怎么办？" 哲人："乱不是问题，<b>你想'压住'乱才是问题</b>——你怕'不被尊敬'。"</div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 不批评、也不表扬</div>
+              <p class="mt-1">两者都需要"权威"做后盾。替代方案：<b>"说出我的感受 + 感谢具体事实"</b>。</p>
+              <ul class="ml-4 mt-1 list-disc">
+                <li>🚫 "你真聪明" → ✅ "我看见你专门挑了难的那道做。"</li>
+                <li>🚫 "怎么又写错" → ✅ "这个我也觉得难，我们一起看看错在哪。"</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-forest/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 信赖 (Trust) vs 信用 (Credit)</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <div class="grid md:grid-cols-2 gap-3">
+              <div class="concept"><b>💳 信用</b><p class="text-sm mt-1">"你做到 X，我才信你 Y。" 像银行账户——出错即冻结。<br/>关键词：<b>有条件 · 能撤销 · 需要证据</b>。</p></div>
+              <div class="concept"><b>💞 信赖</b><p class="text-sm mt-1">"我相信你——<b>哪怕你辜负我</b>。" 这是<b>给自己的勇气</b>，不是给对方的便宜。<br/>关键词：<b>无条件 · 主动 · 与对方行为无关</b>。</p></div>
+            </div>
+            <div class="ex">📖 <i>"如果你只在'对方靠得住'时才信赖，那不叫信赖，叫<b>条件交易</b>。"</i> — 哲人</div>
+            <p>⚠️ <b>信赖 ≠ 被骗也无所谓。</b>它是你<b>选择</b>主动迈出第一步——被辜负也接受这是这趟旅程的成本。</p>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-forest/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 爱 · 主动去爱 · 「我们」的诞生</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>本书最核心，也是争议最大的部分：</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 爱是<b>"任务"</b>，不是<b>"事件"</b></div>
+              <p class="mt-1">大多数浪漫剧本：爱 = "<b>堕入</b>" (fall in love)。阿德勒派：爱 = "<b>共同建立</b>"——像装修一个家，每天都要选一次。</p>
+              <div class="ex">📖 <i>"命中注定的人，是<b>你和他一起 <u>造出</u></b> 的。不是先有那个人，然后你们相遇。"</i></div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 主语从「我」→ 「我们」</div>
+              <p class="mt-1">爱开始的<b>唯一标志</b>：考虑的不再是"我幸福不幸福"，而是"<b>我们</b>幸福不幸福"。</p>
+              <div class="ex">🎬 测试：吵架后第 1 反应是"我赢了没"还是"我们关系怎么样了"？前者是恋爱比赛，后者是爱。</div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 爱是<b>"自立"</b>的最高表现</div>
+              <p class="mt-1">很多人谈恋爱是为了"<b>有个依靠</b>"——但<b>依赖型的爱不算爱</b>。真正成熟的爱来自两个<b>已经能独立站稳</b>的人，他们<b>选择</b>共建。</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-forest/30">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 全书金句墙</summary>
+          <div class="mt-4 space-y-3">
+            <div class="qbox">教育的目标不是<b>干预</b>，是<b>支援自立</b>。</div>
+            <div class="qbox">不存在"我等到合适的人"，<b>合适的人是你和他一起活出来的</b>。</div>
+            <div class="qbox">幸福只存在于<b>贡献感</b>之中。但贡献感<b>不能用来交换</b>。</div>
+            <div class="qbox">我们必须 <b>"先去信赖"</b>—— 这不是天真，这是勇气。</div>
+          </div>
+        </details>
+      </div>
+
+      <div class="mt-8 p-5 rounded-2xl bg-forest/10 border border-forest/30">
+        <div class="font-fun text-xl mb-3">📝 Vol Ⅱ 即时复习（3 题）</div>
+        <div id="quizV2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 第Ⅲ册 ============== -->
+  <section id="book3" class="reveal mb-20">
+    <div class="rounded-3xl p-6 md:p-8 bg-gradient-to-br from-brass/15 to-dust/15 border-2 border-brass/40 shadow-pop">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="text-5xl">📒</div>
+        <div>
+          <div class="font-cinzel tracking-widest text-xs text-leather">VOLUME Ⅲ</div>
+          <h2 class="font-fun text-3xl md:text-4xl">不完美的父母</h2>
+          <div class="text-sm opacity-70">阿德勒原著 · 阿德勒派育儿圣经</div>
+        </div>
+      </div>
+      <p class="leading-relaxed">阿德勒一生最重视的领域：<b>儿童教育</b>。他在维也纳办过 22 间免费儿童咨询所。本书是他育儿思想的精华版。核心一句话：<b>父母不需要完美，但需要懂方法。</b></p>
+
+      <div class="mt-6 space-y-5">
+        <details open class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-brass/40">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 阿德勒派育儿七原则</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <div class="grid md:grid-cols-2 gap-3">
+              <div class="concept"><b>① 平等关系：</b>孩子不是私有财产，是<b>家庭共同体的平等成员</b>。能管，但不能"拥有"。</div>
+              <div class="concept"><b>② 不批评 / 不表扬：</b>两者都是纵向。改成<b>"感谢 + 共情"</b>。</div>
+              <div class="concept"><b>③ 鼓励 (Encouragement)：</b>赋予<b>勇气</b>。"我相信你能"——不评分数，看见努力。</div>
+              <div class="concept"><b>④ 课题分离：</b>是孩子的事，你只能<b>支援</b>。比如他作业、他朋友。</div>
+              <div class="concept"><b>⑤ 自然后果：</b>不戴帽子出去会冷——让<b>寒冷</b>而不是你来教育他。比训斥强 100 倍。</div>
+              <div class="concept"><b>⑥ 共同体感觉：</b>把孩子放进真实社群（家务、邻居、宠物）。<b>孤独养出来的孩子最难教。</b></div>
+              <div class="concept"><b>⑦ 父母先成长：</b>孩子模仿的不是你<b>说的</b>，是你<b>活成的样子</b>。</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-brass/40" id="misb">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 阿德勒派经典：儿童 4 种"不当行为目的"</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>孩子捣乱看似没逻辑，其实在追求<b> 4 个目的之一</b>。看穿目的，回应才对。</p>
+            <div class="grid md:grid-cols-2 gap-3">
+              <div class="concept">
+                <div class="font-fun">① 寻求关注 (Attention)</div>
+                <p class="mt-1 opacity-90">"快看我！"—— 哭闹、捣蛋、撒娇、装病。</p>
+                <div class="ex">✅ 应对：<b>在他"乖"的时候主动关注</b>，捣蛋时<b>克制反应</b>。</div>
+              </div>
+              <div class="concept">
+                <div class="font-fun">② 权力之争 (Power)</div>
+                <p class="mt-1 opacity-90">"你别想管我！"—— 顶嘴、拒绝、对抗。</p>
+                <div class="ex">✅ 应对：<b>不上钩对线</b>。你越生气，他越赢。先离场，事后用横向语气谈。</div>
+              </div>
+              <div class="concept">
+                <div class="font-fun">③ 报复 (Revenge)</div>
+                <p class="mt-1 opacity-90">"既然你不爱我，我让你也痛。"—— 故意摔东西、伤宠物、伤自己。</p>
+                <div class="ex">✅ 应对：<b>不要还击，先看见"受伤的他"</b>。报复型孩子需要的是被理解。</div>
+              </div>
+              <div class="concept">
+                <div class="font-fun">④ 自暴自弃 (Inadequacy)</div>
+                <p class="mt-1 opacity-90">"我就是不行，别再叫我。"—— 放弃、逃避、装失败。</p>
+                <div class="ex">✅ 应对：<b>把任务砍到他能完成的最小版本</b>，每一次小胜利都是"勇气存款"。</div>
+              </div>
+            </div>
+            <div class="qbox">行为差异巨大，但<b> 4 个目的可以覆盖 90% 的儿童不当行为</b>。家长能识别，处理就对了 80%。</div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-brass/40">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> 实战案例（阿德勒咨询所原型）</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <div class="case">
+              <div class="font-fun text-base">🎬 案例 1 · 兄弟打架</div>
+              <p class="mt-1"><b>错误做法：</b>分开 + 训"哥哥让着弟弟"。结果：哥哥怨恨；弟弟学会用哭赢。<br/>
+              <b>阿德勒做法：</b>"<b>这是你们俩的课题，妈妈在隔壁，解决好了再来找我。</b>"——一开始更乱，2 周后他们学会自己谈判。</p>
+            </div>
+            <div class="case">
+              <div class="font-fun text-base">🎬 案例 2 · 写作业拖到半夜</div>
+              <p class="mt-1"><b>错误做法：</b>站旁边催、扣零花钱。<br/>
+              <b>阿德勒做法：</b>"作业是你的课题。你今晚要不要写，由你决定；但<b>没写明天去被老师批评，也是你的课题</b>。"<br/>
+              第一次他被老师批了一次——第二次他自己写了。<b>"自然后果"比一万句训斥都管用。</b></p>
+            </div>
+            <div class="case">
+              <div class="font-fun text-base">🎬 案例 3 · 摔倒哭闹</div>
+              <p class="mt-1"><b>错误做法 A（过度共情）：</b>"哎呀宝宝痛痛！都怪地板！"→ 孩子学会把责任推给外界。<br/>
+              <b>错误做法 B（冷漠）：</b>"哭什么，自己起来！"→ 孩子学会压抑感受。<br/>
+              <b>阿德勒做法：</b>"摔疼了吧。" → 然后<b>等他自己起来</b>。<b>共情情绪，不替他解决</b>。</p>
+            </div>
+            <div class="case">
+              <div class="font-fun text-base">🎬 案例 4 · "妈妈我画得好不好？"</div>
+              <p class="mt-1"><b>错误做法：</b>"哇真棒！" → 训练他<b>"我要让妈妈打分"</b>。<br/>
+              <b>阿德勒做法：</b>"你这里用了好多红色，我很想知道<b>你为什么选红色</b>？" → 把"评价权"还给孩子，让他自己定义"好不好"。</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-brass/40">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> "鼓励"的具体话术</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>阿德勒派最重的"育儿动词"是 <b>Encouragement（鼓励）</b>—— 翻译成中文常被误成"表扬"。两者本质不同：</p>
+            <div class="grid md:grid-cols-2 gap-3">
+              <div class="concept"><b>🚫 表扬 (Praise)</b><p class="text-sm mt-1">·"你真聪明！"<br/>·"考 100 分妈妈给你买玩具。"<br/>·"乖，听话才是好孩子。"<br/><i class="opacity-70">焦点：评价、结果、合规。</i></p></div>
+              <div class="concept"><b>✅ 鼓励 (Encouragement)</b><p class="text-sm mt-1">·"你专门挑了难的那道题做。"<br/>·"我看见你一直试了 3 次。"<br/>·"谢谢你帮我端碗，我轻松多了。"<br/><i class="opacity-70">焦点：努力、过程、贡献。</i></p></div>
+            </div>
+            <div class="ex">📖 <i>"鼓励是让孩子<b>从自己身上找到价值</b>，表扬是让孩子<b>从大人嘴里找到价值</b>。"</i></div>
+          </div>
+        </details>
+      </div>
+
+      <div class="mt-8 p-5 rounded-2xl bg-brass/10 border border-brass/40">
+        <div class="font-fun text-xl mb-3">📝 Vol Ⅲ 即时复习（3 题）</div>
+        <div id="quizV3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 第Ⅳ册 ============== -->
+  <section id="book4" class="reveal mb-20">
+    <div class="rounded-3xl p-6 md:p-8 bg-gradient-to-br from-leather/15 to-burgundy/15 border-2 border-leather/40 shadow-pop">
+      <div class="flex items-center gap-4 mb-4">
+        <div class="text-5xl">📕</div>
+        <div>
+          <div class="font-cinzel tracking-widest text-xs text-leather">VOLUME Ⅳ · 1929</div>
+          <h2 class="font-fun text-3xl md:text-4xl">生活的科学</h2>
+          <div class="text-sm opacity-70">阿德勒亲笔 · The Science of Living · 个体心理学纲领</div>
+        </div>
+      </div>
+      <p class="leading-relaxed">这是阿德勒本人写的<b>"个体心理学入门"</b>。前 3 本是岸见一郎的解读，<b>这一本是阿德勒亲口讲</b>。整本书 12 讲，涵盖儿童类型、自卑、梦、记忆、犯罪、家庭、婚姻、神经症。下面是<b>必读的 6 个章节</b>。</p>
+
+      <div class="mt-6 space-y-5">
+        <details open class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-leather/40" id="lifestyle">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> ① 生活样式 (Lifestyle) — 阿德勒最核心概念</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>阿德勒说：每个人<b>4-5 岁</b>就形成了一套<b>"对自己 + 对世界 + 对他人"</b>的固定看法。这套看法叫<b>"生活样式"</b>，相当于人格的操作系统。</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 三个永恒判断</div>
+              <ul class="mt-2 ml-4 list-disc space-y-1">
+                <li><b>"我是……样的人"</b>（自我概念）</li>
+                <li><b>"他人是……样的"</b>（世界观）</li>
+                <li><b>"所以我要……才能活下去"</b>（行动逻辑）</li>
+              </ul>
+              <div class="ex">🎬 案例：一个"我软弱 / 世界危险 / 所以我必须讨好"的儿童，长大后无论换什么工作，<b>都在重演这套</b>。除非他改写它。</div>
+            </div>
+            <div class="qbox">不是经验决定了我们，<b>是我们赋予经验的意义</b>决定了我们。
+              <div class="text-right text-xs opacity-70 mt-1">— Adler</div></div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-leather/40" id="typology">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> ② 三种问题儿童 (经典分类)</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>阿德勒经过咨询所大量样本，归纳出三类<b>"容易出问题的儿童"</b>。三类都是<b>"自卑感扭曲成自卑情结"</b>的不同形态。</p>
+            <div class="grid md:grid-cols-3 gap-3">
+              <div class="concept">
+                <div class="font-fun">A · 器官缺陷儿童</div>
+                <p class="text-sm mt-1 opacity-90">先天残疾、长期病弱、外貌缺陷。<br/>典型问题：极端自卑 + 厌世<br/>常见出路：要么<b>过度补偿</b>（拼命变强），要么<b>放弃</b>。<br/><i class="opacity-70">阿德勒本人小时候就是这类。</i></p>
+              </div>
+              <div class="concept">
+                <div class="font-fun">B · 被宠坏的儿童</div>
+                <p class="text-sm mt-1 opacity-90">家里一切围着他转。<br/>典型问题：进入社会后<b>无法处理"我不再是中心"</b>。<br/>表现：动不动哭闹、易怒、自杀威胁、操控关系。<br/><i class="opacity-70">阿德勒认为<b>这是最难治</b>的一类。</i></p>
+              </div>
+              <div class="concept">
+                <div class="font-fun">C · 被忽视的儿童</div>
+                <p class="text-sm mt-1 opacity-90">从未感到"<b>我重要</b>"。<br/>典型问题：成年后<b>不相信任何人会帮他</b>、对人际极度警惕。<br/>表现：冷漠、犯罪倾向、情感隔绝。</p>
+              </div>
+            </div>
+            <div class="ex">📖 <i>"<b>所有的儿童问题，本质上都是同一件事：缺乏 <u>共同体感觉</u>。</b>"</i> — Adler</div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-leather/40">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> ③ 出生顺序 (Birth Order) — 阿德勒最有名的预言</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>阿德勒提出：你在家中的<b>位置</b>，深刻塑造你的性格。这个理论被后世大量验证。</p>
+            <div class="grid md:grid-cols-2 gap-3">
+              <div class="concept"><b>👑 长子（First-Born）</b><p class="text-sm mt-1">享受过"独生子"光环，被弟妹"<b>夺位</b>"后失落。<br/>典型性格：<b>保守、负责、爱权威、易焦虑</b>。</p></div>
+              <div class="concept"><b>🥇 次子 / 中间子（Second / Middle）</b><p class="text-sm mt-1">出生即面对"已存在的对手（哥哥姐姐）"。<br/>典型性格：<b>竞争心强、好胜、想超越、灵活</b>。</p></div>
+              <div class="concept"><b>👶 幼子（Last-Born）</b><p class="text-sm mt-1">所有人都比他大、比他能。<br/>典型性格：<b>要么野心爆棚（要超过所有人），要么躺平依赖</b>。</p></div>
+              <div class="concept"><b>🌟 独生子（Only Child）</b><p class="text-sm mt-1">长期是父母世界的中心。<br/>典型性格：<b>早熟、和大人亲近，但<u>难以处理同辈竞争</u></b>。</p></div>
+            </div>
+            <div class="ex">⚠️ 阿德勒强调：这<b>不是命运</b>，只是<b>倾向</b>。看懂自己的倾向 = 更容易改。</div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-leather/40" id="crime">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> ④ 犯罪 · 神经症 · 自杀 — 同一根源</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>阿德勒的<b>统一解释</b>：神经症、犯罪、自杀——都是<b>"缺乏共同体感觉的人在逃避三大任务"</b>的不同表现形式。</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 犯罪者的心理</div>
+              <p class="mt-1">阿德勒拒绝"<b>天生犯罪人</b>"理论。他研究了大量罪犯，结论："罪犯不是没大脑——<b>他用大脑选了一条捷径</b>。"<br/>所有罪犯共有一个特征：<b>"我配不上 / 我得不到 / 那我就抢"</b>——这是<b>优越情结</b>的极端形态。</p>
+              <div class="ex">🎬 案例：阿德勒在监狱里见过一名小偷。问他偷的最初理由——他说"<b>我妹妹生日，我没钱买礼物。</b>"<br/>阿德勒说："看，他甚至有共同体感觉的<b>残余</b>。问题是这点感觉没能引导他选合法路径。"</div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 神经症 = 巧妙的"安全装置"</div>
+              <p class="mt-1">广场恐惧症、社交恐惧、强迫症……都是<b>"为了不面对三大任务"</b>而构建的：<br/>"我不能出门 → 所以我没办法工作/交友/谈恋爱 → 我的'失败'有了合法理由"</p>
+              <div class="ex">📖 <i>"神经症患者不是病了，而是<b>选了一条'对他有用'的病</b>。"</i> — Adler</div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 自杀的目的论</div>
+              <p class="mt-1">阿德勒最具争议的一段。他说：很多自杀<b>有 hidden message</b>——"<b>看你做了什么</b>"，是<b>报复型行为</b>，目的是让活着的人感到罪责。<br/>⚠️ 这不是为自杀辩护，是<b>提醒亲友：不要让"被报复"成为唯一关注他的方式</b>。</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-leather/40" id="dreams">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> ⑤ 梦 与 早期记忆 — 阿德勒的诊断工具</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <p>这一章是阿德勒和弗洛伊德分歧最大的。</p>
+            <div class="concept">
+              <div class="font-fun text-base">📌 梦不是"被压抑欲望"的呈现</div>
+              <p class="mt-1">弗洛伊德派：梦 = 童年被压抑的性欲在伪装。<br/>阿德勒派：梦 = <b>"睡眠中的人在为<u>明天的目的</u>做情绪准备"</b>。比如你怕明天的演讲，梦里会自动调出"威慑感"来强化"逃避"的合理性。</p>
+              <div class="ex">📖 <i>"梦不揭示我们的过去，<b>它服务于我们的目的</b>。"</i></div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 早期记忆 (Early Recollection) — 个人神话</div>
+              <p class="mt-1">阿德勒发明的诊断技术：让来访者讲<b>"你能想起的最早一件事"</b>。<br/>关键：内容真实与否<b>不重要</b>。<b>记忆是被你<u>挑选</u>的</b>——你挑了它，因为它<b>印证了你的生活样式</b>。</p>
+              <div class="ex">🎬 案例：一位女士的最早记忆是"妈妈带我去看弟弟出生"。阿德勒立刻判断：她终生<b>怀疑"自己不够被爱"</b>。后续咨询全部证实。</div>
+            </div>
+          </div>
+        </details>
+
+        <details class="rounded-2xl bg-white/70 dark:bg-white/5 p-5 border border-leather/40">
+          <summary class="font-fun text-xl flex items-center gap-2"><span class="chev">▶</span> ⑥ 婚姻 · 工作 · 社会兴趣（结语）</summary>
+          <div class="mt-4 space-y-3 text-sm">
+            <div class="concept">
+              <div class="font-fun text-base">📌 婚姻 = 最严苛的"共同体训练"</div>
+              <p class="mt-1">阿德勒把婚姻当成<b>"两人的合作课题"</b>。能不能进入婚姻不是测试"你爱不爱他"，是测试"<b>你能不能从'我'升级到'我们'</b>"。</p>
+              <div class="ex">⚠️ 他警告：被宠坏的孩子<b>最容易在婚姻里失败</b>——因为他们等着"伴侣继续宠"，但伴侣不是父母。</div>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 工作 ≠ 谋生</div>
+              <p class="mt-1">阿德勒派的工作观和现代"职业规划"完全不同：<b>工作 = 你对人类大共同体的贡献</b>。哪怕扫地，也是。<br/><i>"一个清洁工真心觉得'我让街道干净'，他的工作满足感比一个'只为薪水'的高管更高。"</i></p>
+            </div>
+            <div class="concept">
+              <div class="font-fun text-base">📌 社会兴趣 (Social Interest) — 阿德勒的"终极指标"</div>
+              <p class="mt-1">阿德勒认为，<b>一个人心理健康的唯一可观察指标</b>是：<b>"他对他人/共同体感不感兴趣"</b>。<br/>有兴趣 = 健康；只关心自己 = 各种神经症的温床。</p>
+              <div class="qbox">人类的整个进化史，是<b>"个体逐渐学会合作"</b>的历史。<br/>合作能力 = 心理健康的最终衡量标准。
+                <div class="text-right text-xs opacity-70 mt-1">— Adler · 生活的科学结语</div></div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="mt-8 p-5 rounded-2xl bg-leather/10 border border-leather/40">
+        <div class="font-fun text-xl mb-3">📝 Vol Ⅳ 即时复习（3 题）</div>
+        <div id="quizV4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============== 总评测 ============== -->
+  <section id="master" class="reveal mb-20">
+    <div class="flex items-center gap-3 mb-6"><span class="text-3xl">🎓</span>
+      <h2 class="font-fun text-3xl md:text-4xl">终章 · 阿德勒派毕业总考（10 题）</h2></div>
+    <div class="glass rounded-3xl p-6 shadow-pop">
+      <p class="text-sm opacity-80 mb-4">综合 4 册内容，看你是<b>读懂了阿德勒</b>，还是<b>读完就忘</b>。</p>
+      <div id="masterQuiz"></div>
+    </div>
+  </section>
+
+  </div>
+
+  <footer class="reveal text-center text-xs opacity-60 py-10">
+    <p>本页趣味改编自 <b>阿德勒『自我启发之父』纪念套装 4 册</b>。理论 · 案例 · 金句尽量忠于原书。</p>
+    <p class="mt-1">© Adler Memorial Library · made with 🕯️ + 📚</p>
+  </footer>
+</main>
+
+<div class="egg" title="点我有惊喜" onclick="easterEgg()"><i class="fa-solid fa-feather"></i></div>
+
+<script id="dataScript">
+window.QUIZ_V1 = [
+  {q:'第一夜核心是？',options:[
+    {t:'A. 原因论：童年决定一切',s:1,fb:'这是弗洛伊德派。阿德勒反过来：<b>目的论</b>。'},
+    {t:'B. 目的论：你为某个目的"选择"了现在',s:3,fb:'正解 ✅ 这是阿德勒派核心。'},
+    {t:'C. 命中注定论',s:1,fb:'阿德勒派最反对宿命。'},
+  ]},
+  {q:'课题分离的判断标准？',options:[
+    {t:'A. 谁先发起的就是谁的',s:1,fb:'❌ 跟谁发起无关。'},
+    {t:'B. 谁承担最终后果，就是谁的课题',s:3,fb:'正解 ✅'},
+    {t:'C. 父母的事永远归父母',s:1,fb:'❌ 课题不按身份分。'},
+  ]},
+  {q:'"被讨厌的勇气"的本意是？',options:[
+    {t:'A. 主动让人讨厌你',s:1,fb:'❌ 不是去找架打。'},
+    {t:'B. 允许"自己被一部分人讨厌"，换来自由',s:3,fb:'正解 ✅ 1 讨厌 / 7 无所谓 / 2 喜欢。'},
+    {t:'C. 心狠手辣',s:1,fb:'❌ 完全不是这个意思。'},
+  ]},
+];
+window.QUIZ_V2 = [
+  {q:'信赖 vs 信用？',options:[
+    {t:'A. 信赖 = 对方先做到 X 我再信',s:1,fb:'❌ 这是信用。'},
+    {t:'B. 信赖 = 无条件主动信，哪怕被辜负',s:3,fb:'正解 ✅ 是给自己的勇气。'},
+    {t:'C. 信赖 = 完全不设边界',s:1,fb:'❌ 信赖不等于被骗也无所谓。'},
+  ]},
+  {q:'教育的唯一目标是？',options:[
+    {t:'A. 听话',s:1,fb:'❌ 听话的孩子不是教出来的，是造出来的。'},
+    {t:'B. 自立',s:3,fb:'正解 ✅ 让孩子"我能自己决定"。'},
+    {t:'C. 高分',s:1,fb:'❌ 分数是工业副产品。'},
+  ]},
+  {q:'"主动去爱"的标志是？',options:[
+    {t:'A. 等到命中注定的人出现',s:1,fb:'❌ 命中注定的人是<b>共同造出来</b>的。'},
+    {t:'B. 主语从「我」换到「我们」',s:3,fb:'正解 ✅ 必杀技。'},
+    {t:'C. 牺牲自己',s:1,fb:'❌ 牺牲是依赖型变种。'},
+  ]},
+];
+window.QUIZ_V3 = [
+  {q:'孩子捣蛋目的中，最难处理的是？',options:[
+    {t:'A. 寻求关注',s:1,fb:'其实较易：乖时主动关注他。'},
+    {t:'B. 报复',s:3,fb:'正解 ✅ 需要先看见"受伤的他"。最难。'},
+    {t:'C. 自暴自弃',s:1,fb:'用小胜利积累，也较有路径。'},
+  ]},
+  {q:'孩子摔倒哭，阿德勒做法？',options:[
+    {t:'A. "都怪地板！" 替他打地板',s:1,fb:'❌ 教他责任外推。'},
+    {t:'B. "摔疼了吧" + 等他自己起来',s:3,fb:'正解 ✅ 共情情绪，不替他解决。'},
+    {t:'C. "哭什么自己起来"',s:1,fb:'❌ 教他压抑感受。'},
+  ]},
+  {q:'"鼓励" vs "表扬"？',options:[
+    {t:'A. "你真聪明！"',s:1,fb:'❌ 这是表扬——训练他靠大人打分。'},
+    {t:'B. "我看见你专门挑了难的那道做"',s:3,fb:'正解 ✅ 鼓励 = 看见努力，让他从自身找价值。'},
+    {t:'C. "考 100 给奖励"',s:1,fb:'❌ 用奖励=纵向控制。'},
+  ]},
+];
+window.QUIZ_V4 = [
+  {q:'阿德勒派认为梦的功能是？',options:[
+    {t:'A. 表达童年被压抑的性欲',s:1,fb:'❌ 这是弗洛伊德派。'},
+    {t:'B. 为明天的"目的"做情绪准备',s:3,fb:'正解 ✅ 梦服务于目的。'},
+    {t:'C. 完全无意义',s:1,fb:'❌ 阿德勒认为梦是有目的的。'},
+  ]},
+  {q:'阿德勒说三种"问题儿童"中，最难治的是？',options:[
+    {t:'A. 器官缺陷儿童',s:1,fb:'他们常能"过度补偿"出来。'},
+    {t:'B. 被宠坏的儿童',s:3,fb:'正解 ✅ 因为他们一直拒绝"我不再是中心"。'},
+    {t:'C. 被忽视的儿童',s:1,fb:'难，但比被宠坏的好治。'},
+  ]},
+  {q:'阿德勒最看重的心理健康指标是？',options:[
+    {t:'A. 自尊高低',s:1,fb:'❌ 自尊只是表面。'},
+    {t:'B. 社会兴趣（对他人/共同体的兴趣）',s:3,fb:'正解 ✅ 这是阿德勒一生的核心命题。'},
+    {t:'C. 智商',s:1,fb:'❌ 智商 vs 心理健康关系不大。'},
+  ]},
+];
+window.MASTER_QUIZ = [
+  {q:'(综合) 朋友毁约第 3 次了，你？',options:[
+    {t:'A. 切断关系',s:1,fb:'切断是安全，不是信赖。'},
+    {t:'B. 列账本+冷战',s:1,fb:'信用模式：累。'},
+    {t:'C. "我还是相信你，但我们要谈谈这个模式"',s:3,fb:'信赖 + 边界。'},
+  ]},
+  {q:'(综合) 你想换工作，但怕重来一遍。',options:[
+    {t:'A. 等"准备好"再说',s:1,fb:'"准备好"永远不来。'},
+    {t:'B. 今天投 1 份',s:3,fb:'最小一步 = 跨入新生活样式。'},
+    {t:'C. 报班学技能后再说',s:1,fb:'学习常是改变的麻醉剂。'},
+  ]},
+  {q:'(综合) 孩子说"我做不到"，你？',options:[
+    {t:'A. "你可以的！" 然后强推',s:1,fb:'强推 = 否认他的感受。'},
+    {t:'B. "妈妈替你做"',s:1,fb:'剥夺他练习的机会。'},
+    {t:'C. "听上去你觉得太难，要不要我们把它砍到 5 分钟版本？"',s:3,fb:'共情+砍小任务=阿德勒派标准操作。'},
+  ]},
+  {q:'(综合) 你被领导批评，第一反应？',options:[
+    {t:'A. 我太差劲了',s:1,fb:'自卑情结启动。'},
+    {t:'B. 都是他没说清楚',s:1,fb:'外推 = 优越情结的小变种。'},
+    {t:'C. 我的事是接下来怎么改，他怎么看是他的事',s:3,fb:'课题分离 + 行动 = 阿德勒派双 BUFF。'},
+  ]},
+  {q:'(综合) 你看见自己父母正在重复"控制 + 焦虑"的循环。',options:[
+    {t:'A. 把这本书甩给他们',s:1,fb:'强加 = 越界。'},
+    {t:'B. "他们的人生是他们的课题"，你做好自己的',s:3,fb:'课题分离的成熟版。'},
+    {t:'C. 跟他们对线吵架',s:1,fb:'你也卷入了他们的剧本。'},
+  ]},
+  {q:'(综合) 关于"自卑感"，下列哪个是健康的？',options:[
+    {t:'A. "我自卑，所以我躺平。"',s:1,fb:'自卑情结。'},
+    {t:'B. "我自卑，所以我学。"',s:3,fb:'自卑感的正确用法。'},
+    {t:'C. "我自卑，所以我装作很厉害。"',s:1,fb:'优越情结。'},
+  ]},
+  {q:'(综合) 谈恋爱时你考虑的是？',options:[
+    {t:'A. "我有没有他/她我都开心"',s:2,fb:'独立可以，但还不是爱。'},
+    {t:'B. "我们能不能一起把这事过好"',s:3,fb:'必杀技：「我们」诞生。'},
+    {t:'C. "他/她是不是我的命中注定"',s:1,fb:'宿命论 — 浪漫但脆。'},
+  ]},
+  {q:'(综合) 你最早的童年记忆是 "妈妈带我看弟弟出生"。阿德勒会判断你？',options:[
+    {t:'A. 你忌妒心强',s:2,fb:'部分对。'},
+    {t:'B. 你终生在追问 "我是否被爱"',s:3,fb:'正解 ✅ 早期记忆 = 生活样式快照。'},
+    {t:'C. 你讨厌你弟弟',s:1,fb:'不一定。'},
+  ]},
+  {q:'(综合) 你工作不顺，最该做的是？',options:[
+    {t:'A. 跳槽换地方',s:1,fb:'跳槽治标。'},
+    {t:'B. 问 "我能在当下贡献什么？"',s:3,fb:'工作=共同体感觉入口，阿德勒派标准答案。'},
+    {t:'C. 等老板换人',s:1,fb:'外因等待 = 决定论复发。'},
+  ]},
+  {q:'(综合) 一句话总结阿德勒：',options:[
+    {t:'A. 童年决定一切',s:1,fb:'❌ 这是他反对的。'},
+    {t:'B. 你随时可以重选生活样式',s:3,fb:'正解 ✅ "勇气"系列的所有书最终都在说这件事。'},
+    {t:'C. 努力就有钱',s:1,fb:'❌ 这是成功学，不是阿德勒。'},
+  ]},
+];
+</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>Array.from(document.querySelectorAll(s));
+
+function toggleMenu(open){$('#mobileMenu').classList.toggle('hidden',!open)}
+$('#menuBtn').onclick=()=>toggleMenu(true);
+$('#darkBtn').onclick=()=>{document.documentElement.classList.toggle('dark');localStorage.setItem('al-dark',document.documentElement.classList.contains('dark')?'1':'0')};
+if(localStorage.getItem('al-dark')==='1') document.documentElement.classList.add('dark');
+
+function confettiBurst(n=30){
+  const colors=['#7a2a3b','#caa472','#3f6f5b','#c0364c','#a4946a','#6fb6d9'];
+  for(let i=0;i<n;i++){
+    const d=document.createElement('div');
+    d.style.cssText=`position:fixed;left:${50+(Math.random()-0.5)*30}%;top:${20+Math.random()*40}%;width:10px;height:10px;background:${colors[i%6]};z-index:80;border-radius:2px;pointer-events:none;transition:transform 1.2s ease,opacity 1.2s ease;transform:translate(0,0) rotate(0deg);`;
+    document.body.appendChild(d);
+    requestAnimationFrame(()=>{const x=(Math.random()-0.5)*600,y=200+Math.random()*400,r=Math.random()*720;d.style.transform=`translate(${x}px,${y}px) rotate(${r}deg)`;d.style.opacity=0});
+    setTimeout(()=>d.remove(),1300);
+  }
+}
+
+let eg=0;
+function easterEgg(){
+  eg++;
+  const m=['🥚 阿德勒被弗洛伊德开除时，带走了协会一半的人。','🥚 维也纳曾有 22 间他创办的免费儿童咨询所。','🥚 他演讲时永远说："我希望听众里没有专家。"','🥚 1937 年苏格兰演讲途中倒下，留下 30 多本书。','🎉 你已经到了图书馆最深处。'];
+  const t=document.createElement('div');
+  t.className='fixed left-1/2 -translate-x-1/2 bottom-20 bg-ink text-cream px-5 py-3 rounded-2xl z-[70] max-w-[90%] text-sm';
+  t.style.cssText+='box-shadow:0 10px 30px rgba(0,0,0,.3)';
+  t.innerHTML=m[Math.min(eg-1,m.length-1)];
+  document.body.appendChild(t);
+  setTimeout(()=>{t.style.transition='all .5s';t.style.opacity=0},3500);
+  setTimeout(()=>t.remove(),4200);
+  confettiBurst(20);
+}
+
+/* render reveal & nav highlight */
+function setupReveal(){
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.15});
+  $$('.reveal').forEach(el=>io.observe(el));
+}
+function setupNav(){
+  const ids=$$('section[id]').map(s=>s.id);
+  function highlight(){
+    let cur=ids[0];
+    for(const id of ids){const el=document.getElementById(id);if(el && el.getBoundingClientRect().top-120<=0) cur=id}
+    $$('.nav-link').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+  }
+  window.addEventListener('scroll',highlight);highlight();
+}
+
+/* mini quiz */
+function renderQuiz(target,data){
+  const el=document.getElementById(target);
+  let qi=0,score=0;
+  function render(){
+    if(qi>=data.length){el.innerHTML=`<div class="text-center"><div class="font-fun text-2xl">得分 ${score}/${data.length*3}</div><div class="text-sm opacity-70 mt-1">${score>=data.length*2?'🎓 完全掌握，去下一册':'📖 建议回去再读一遍'}</div></div>`;confettiBurst(20);return}
+    const Q=data[qi];
+    el.innerHTML=`<div class="font-fun mb-2">${qi+1}/${data.length}: ${Q.q}</div>` +
+      `<div class="grid gap-2">${Q.options.map((o,i)=>`<button class="choice text-left p-2 rounded-lg bg-white/70 dark:bg-white/5 border border-black/10 dark:border-white/10 hover:bg-brass/20 text-sm" data-i="${i}">${o.t}</button>`).join('')}</div>` +
+      `<div class="fb hidden mt-3 p-3 rounded-lg text-sm"></div>`;
+    el.querySelectorAll('.choice').forEach(b=>b.onclick=()=>{
+      const i=+b.dataset.i,o=Q.options[i];score+=o.s;
+      const fb=el.querySelector('.fb');fb.classList.remove('hidden','bg-forest/15','bg-burgundy/15');
+      fb.classList.add(o.s===3?'bg-forest/15':'bg-burgundy/15');
+      fb.innerHTML=`<b>${o.s===3?'🎯':'📖'}</b> ${o.fb}`;
+      el.querySelectorAll('.choice').forEach(b=>b.disabled=true);
+      setTimeout(()=>{qi++;render()},1400);
+    });
+  }
+  render();
+}
+
+setupReveal();setupNav();
+renderQuiz('quizV1',window.QUIZ_V1);
+renderQuiz('quizV2',window.QUIZ_V2);
+renderQuiz('quizV3',window.QUIZ_V3);
+renderQuiz('quizV4',window.QUIZ_V4);
+renderQuiz('masterQuiz',window.MASTER_QUIZ);
+</script>
+</body>
+</html>
